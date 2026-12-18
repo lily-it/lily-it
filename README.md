@@ -24,13 +24,13 @@
 
 ### 👩‍💻 About Me
 
-I am a **Real World Programming Apprentice (R&D BIOS Division)** at **GSK (GlaxoSmithKline)** based in **Bengaluru, India**, with hands-on experience in R&D analytics, data processing, and analytical application development.
+I am a **Real World Programming Apprentice** in the **R&D BIOS Division** at **GSK (GlaxoSmithKline)** based in **Bengaluru, India**, with hands-on experience in R&D analytics, data processing, and analytical application development.
 
-Skilled in **Python, R, and SQL**, I build reusable data-processing workflows, interactive dashboards, and statistical analyses—while contributing to **LLM integration** and **AI-powered conversational applications** with a focus on Data Science, AI, and Machine Learning.
+Skilled in **Python, R, and SQL**, I build reusable data-processing workflows, interactive dashboards, and statistical analyses. I also contribute to **LLM integration** and **AI-powered conversational application development**, with a strong focus on advancing my expertise in **Data Science, Artificial Intelligence, and Machine Learning**.
 
-- 🔭 **I’m currently working on:** R&D analytical solutions, Databricks/SQL workflows, and LLM-powered AI agents at **GSK**.
-- 🌱 **I’m currently exploring:** Machine Learning, Conversational AI, Human-in-the-Loop (HITL) workflows, and AI Guardrails.
-- 🎓 **Education:** B.E. in Computer Science @ Atria Institute of Technology (CGPA: 8.2/10).
+- 🔭 **Currently working on:** R&D analytical solutions, Databricks/SQL workflows, and LLM-powered AI agents at **GSK**.
+- 🌱 **Currently exploring:** Machine Learning, Conversational AI, Human-in-the-Loop (HITL) systems, and AI Guardrails & Safety.
+- 🎓 **Education:** B.E. in Computer Science @ Atria Institute of Technology (2020–2024 | CGPA: 8.2/10).
 - ⚡ **Fun fact:** I love applying AI and data science to solve real-world health and lifestyle problems!
 
 ---
@@ -45,45 +45,64 @@ Skilled in **Python, R, and SQL**, I build reusable data-processing workflows, i
 | ![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white) | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) | ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black) | ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) |
 | ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white) | ![Next JS](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white) | ![RStudio](https://img.shields.io/badge/RStudio-75AADB?style=flat&logo=rstudio&logoColor=white) | ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual%20studio%20code&logoColor=white) |
 | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white) | ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) | ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white) | ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white) |
-| ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white) | ![Domino](https://img.shields.io/badge/Domino-4B286D?style=flat&logoColor=white) | ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=black) |
+| ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white) | ![Domino](https://img.shields.io/badge/Domino-4B286D?style=flat&logo=white) | ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=black) |
 
 </div>
 
+**Core Competencies:**
+- **Data Science & Statistics:** Statistical Analysis, Supervised & Unsupervised Learning, Regression, Classification, Survival Analysis, Introductory NLP Concepts.
+- **AI & LLM:** LLM Integration, Prompt Engineering, Conversational AI, Human-in-the-Loop (HITL), AI Guardrails & Safety.
+- **Databases & Data Handling:** SQL Querying & Query Optimization, Data Transformation, ODBC.
+- **Computer Science Fundamentals:** Data Structures & Algorithms (DSA), Object-Oriented Programming (OOP), DBMS.
+
 ---
 
-### 💼 Experience
+### 💼 Professional Experience
 
-**Real World Programming Apprentice — R&D BIOS Division** @ *GSK (GlaxoSmithKline)* *(Feb 2026 – Present)*
-- 📊 **R&D Analytics & Workflows:** Build data-driven analytical solutions and reusable SQL extraction/transformation pipelines using **Python, R, SQL, and Databricks**.
-- 🤖 **AI Agent & LLM Integration:** Integrate LLM-powered conversational capabilities featuring context management, typed tool/function calling, streaming responses, and **Human-in-the-Loop (HITL)** workflows.
-- 🔒 **Security & Quality Assurance:** Strengthen data security via access controls, secrets management, output validation, and audit logging; contribute to QA across **200+ automated test cases**.
+#### **Real World Programming Apprentice — R&D BIOS Division** @ *GSK (GlaxoSmithKline)*
+*Bengaluru, India | Feb 2026 – Present*
+- 📊 **R&D Analytical Solutions:** Build data-driven analytical solutions using **Python, R, SQL, and Databricks**, transforming complex datasets into actionable insights for cross-functional teams.
+- 🔄 **Reusable Data Pipelines:** Develop reusable data-processing workflows for SQL-based extraction, transformation, and filtering to support reliable analytical applications.
+- 🤖 **AI Agent & LLM Integration:** Contribute to AI agent development by integrating LLM-powered conversational capabilities—enabling natural-language data interaction via context management, typed tool/function calling, streaming responses, and **Human-in-the-Loop (HITL)** workflows.
+- 📈 **Statistical Analysis & Validation:** Leverage SQL, statistical methods, and data validation techniques to analyze datasets, generate meaningful summaries, and support informed decision-making.
+- 🔒 **Data Security & Governance:** Strengthen application security through access controls, secrets management, sensitive-data protection, output validation, and audit logging.
+- ✅ **Quality Assurance & Engineering Practices:** Contribute to QA across **200+ automated test cases** validating functionality, security, and deployment reliability, while following production-grade practices (Git version control, dependency management, logging, caching, performance monitoring, and technical documentation).
 
-**Data Science Intern** @ *Aqmenz Automation Pvt. Ltd.* *(Dec 2024 – Feb 2025)*
-- ⚙️ **Workflow Automation:** Automated data extraction and transformation pipelines using Python and SQL, reducing manual processing effort by **40%**.
-- 🧹 **Data Quality:** Cleaned and validated datasets, improving data quality and analysis accuracy by **30%**.
-- 📈 **Visualization:** Built **Power BI** dashboards to communicate analytical findings to business stakeholders.
+#### **Data Science Intern** @ *Aqmenz Automation Pvt. Ltd.*
+*Bengaluru, India | Dec 2024 – Feb 2025*
+- ⚙️ **ETL Automation:** Automated data extraction and transformation workflows using **Python and SQL**, reducing manual processing effort by **40%**.
+- 🧹 **Data Cleaning & Validation:** Cleaned and validated datasets, improving data quality and analysis accuracy by **30%**.
+- 📊 **Business Intelligence:** Created **Power BI** dashboards to visualize datasets and communicate analytical findings to business stakeholders.
 
 ---
 
 ### 🚀 Featured Projects
 
 #### 🛍️ **[H&M Personalized Fashion Recommender](https://github.com/lily-it/hm-ai-fashion-recommender)**
-> *Hybrid recommendation engine with visual similarity matching.*
-> Engineered a hybrid recommendation system combining collaborative and content-based filtering with **ResNet-based image embeddings**, deployed full-stack with FastAPI and Next.js on Render and Vercel.
+- Engineered a hybrid recommendation system combining **collaborative and content-based filtering** to generate personalized fashion recommendations.
+- Implemented visual product similarity matching using **ResNet-based image embeddings** to identify and recommend visually similar fashion items.
+- Built and deployed a full-stack application integrating a **FastAPI** backend with a **Next.js** frontend on **Render** and **Vercel**.
 <br/>
-`Python` `PyTorch` `FastAPI` `Next.js` `Render` `Vercel`
+`Python` `PyTorch` `FastAPI` `Next.js` `ResNet` `Render` `Vercel`
 
 #### 🎬 **[CineSense — AI Movie Discovery Platform](https://github.com/lily-it/cinesense-ai)**
-> *Personalized movie discovery powered by custom affinity scoring.*
-> Built a responsive platform fetching metadata for **1,000+ films** via the TMDB API, featuring custom affinity-based recommendations and Git-based CI/CD deployment.
+- Designed a responsive movie discovery platform leveraging the **TMDB API** to retrieve and display metadata for **1,000+ films**, featuring personalized recommendations via custom affinity scoring.
+- Deployed the application using **Render** and **Vercel**, implementing **Git-based CI/CD** workflows for streamlined releases.
 <br/>
-`Python` `PostgreSQL` `Supabase` `Render` `Vercel`
+`Python` `PostgreSQL` `Supabase` `TMDB API` `Render` `Vercel`
 
 #### 🥗 **Federated Learning-Based Diet Recommendation System**
-> *Privacy-first HealthTech.*
-> Developed a privacy-preserving recommendation system using **Federated Learning (FedAvg)** and distributed training, achieving **96% food image classification accuracy**.
+- Developed a privacy-preserving recommendation system using **Federated Learning** and distributed model training.
+- Implemented the **Federated Averaging (FedAvg)** algorithm and achieved **96% food image classification accuracy**, evaluated using Precision, Recall, and F1-score.
 <br/>
 `Python` `Deep Learning` `Flower` `FedAvg` `Privacy AI`
+
+---
+
+### 🎓 Education
+
+- **Atria Institute of Technology**, Bengaluru, India *(2020 – 2024)*  
+  Bachelor of Engineering in Computer Science | **CGPA: 8.2 / 10**
 
 ---
 
@@ -92,15 +111,3 @@ Skilled in **Python, R, and SQL**, I build reusable data-processing workflows, i
 - 🏆 **Infosys AI Foundation Certification**
 - 🏆 **Microsoft: Deploy and Maintain Power BI Assets and Capstone Project**
 - 🏆 **Microsoft: Data Analysis and Visualization with Power BI**
-
----
-
-### 📊 GitHub Analytics
-
-<div align="center">
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api?username=lily-it&show_icons=true&theme=tokyonight&count_private=true" alt="Dixika's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lily-it&layout=compact&theme=tokyonight" alt="Top Languages" />
-  <br/>
-  <br/>
-</div>
